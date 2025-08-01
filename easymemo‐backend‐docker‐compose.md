@@ -1,3 +1,4 @@
+```
 version: '3.8'
 
 services:
@@ -19,3 +20,4 @@ networks:
   easymemo-network:
     external: true      # 이미 만든 네트워크 쓸 때 추가!
     name: easymemo-network
+```
